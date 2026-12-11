@@ -8,6 +8,7 @@ import UsersView from '../views/UsersView.vue';
 import AlertsView from '../views/AlertsView.vue';
 import StorageModelView from "../views/StorageModelView.vue";
 import ReportsView from "../views/ReportsView.vue";
+import LabStorageView from "@/views/LabStorageView.vue";
 
 const routes = [
     {
@@ -50,6 +51,12 @@ const routes = [
         path: '/alerts',
         name: 'Alerts',
         component: AlertsView,
+        meta: { requiresAuth: true }
+    },
+    {
+        path: '/lab-storage',
+        name: 'Lab-Storage',
+        component: LabStorageView,
         meta: { requiresAuth: true }
     },
     {
