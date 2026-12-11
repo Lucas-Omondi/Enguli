@@ -688,4 +688,59 @@ onMounted(() => {
   gap: 0.5rem;
   color: #8c857b;
 }
+/* Mobile refinements */
+@media (max-width: 640px) {
+  .storage-model-page {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .page-title {
+    font-size: 1.15rem;
+  }
+
+  .station-select-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .station-select {
+    width: 100%;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .input-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .storage-bar-labels {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .storage-percent-num {
+    font-size: 1.5rem;
+  }
+
+  .metric-val {
+    font-size: 1.05rem;
+  }
+
+  .formula-box code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .metrics-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
